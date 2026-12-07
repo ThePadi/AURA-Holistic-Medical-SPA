@@ -755,6 +755,27 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
 .logo__name{font-size:1.75rem}
 .note a{display:inline-flex;align-items:center;min-height:44px;vertical-align:middle;margin:-12px 0}
 @media (max-width:380px){ .logo__sub{letter-spacing:.06em !important} }
+
+/* aura: concentric gold half-circles around the mirror, gently pulsing outwards */
+.mirror__ring{display:none}
+.halo{position:absolute;inset:0;width:100%;height:100%;z-index:0;overflow:visible;pointer-events:none}
+.halo path{fill:none;stroke:url(#hg);stroke-width:.45;stroke-linecap:round;stroke-dasharray:1;stroke-dashoffset:0;
+  transform-box:view-box;transform-origin:50px 44px;
+  animation:arcIn 1.6s var(--ease-out) backwards,auraPulse 7s ease-in-out infinite}
+.halo .a1{stroke-width:.6;animation-delay:.15s,1.9s}
+.halo .a2{animation-delay:.35s,2.6s;opacity:.8}
+.halo .a3{stroke-width:.35;animation-delay:.55s,3.3s;opacity:.6}
+.halo .a4{stroke-width:.3;animation-delay:.75s,4s;opacity:.45}
+@keyframes arcIn{from{stroke-dashoffset:1}}
+@keyframes auraPulse{0%,100%{transform:scale(1)}45%{transform:scale(1.025)}}
+/* page heads: half-circle aura instead of a full ring */
+.phead__glow{border:0 !important;box-shadow:none !important;border-radius:0 !important;aspect-ratio:2/1 !important;top:auto !important;bottom:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 100'%3E%3Cg fill='none' stroke='%23B08D57'%3E%3Cpath d='M20 100a80 80 0 0 1 160 0' stroke-width='.8' opacity='.55'/%3E%3Cpath d='M8 100a92 92 0 0 1 184 0' stroke-width='.6' opacity='.38'/%3E%3Cpath d='M-6 100a106 106 0 0 1 212 0' stroke-width='.5' opacity='.24'/%3E%3C/g%3E%3C/svg%3E") center bottom/100% auto no-repeat !important;
+  transform-origin:50% 100%;animation:headAura 8s ease-in-out infinite !important}
+@keyframes headAura{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.03)}}
+@media (max-width:760px){.phead__glow{width:220px !important;right:-90px !important;top:auto !important}}
+@media (prefers-reduced-motion:reduce){.halo path,.phead__glow{animation:none !important}}
+@media (max-width:899px){.hero .mirror{margin-top:clamp(40px,12vw,64px)}}
 </style>
 </head>
 <body>
@@ -808,7 +829,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
         <a class="rating" href="#opinie"><span class="stars" aria-hidden="true"><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg><svg><use href="#i-star"/></svg></span><span><b>5,0</b> z 337 opinii na Booksy</span></a>
       </div>
       <figure class="mirror">
-        <svg class="mirror__ring" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="98" pathLength="1"/><circle class="r2" cx="100" cy="100" r="92" pathLength="1"/></svg>
+        <svg class="halo" viewBox="0 0 100 112" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C9A86C" stop-opacity="0"/><stop offset=".22" stop-color="#C9A86C"/><stop offset=".5" stop-color="#B08D57"/><stop offset=".78" stop-color="#C9A86C"/><stop offset="1" stop-color="#C9A86C" stop-opacity="0"/></linearGradient></defs><path class="a1" d="M7 44A43 43 0 0 1 93 44" pathLength="1"/><path class="a2" d="M1 44A49 49 0 0 1 99 44" pathLength="1"/><path class="a3" d="M-6 44A56 56 0 0 1 106 44" pathLength="1"/><path class="a4" d="M-14 44A64 64 0 0 1 114 44" pathLength="1"/></svg>
         <span class="mirror__img"><img src="img/kinga_portret.webp" alt="Kinga Zalewska, AURA HOLISTIC MEDICAL&amp;SPA" width="804" height="1005" fetchpriority="high"></span>
         <figcaption>Kinga Zalewska<small>medycyna estetyczna i&nbsp;autologiczna</small></figcaption>
       </figure>
