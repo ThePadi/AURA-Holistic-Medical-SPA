@@ -786,6 +786,29 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
 .halo .a1{animation-delay:.15s,0s}.halo .a2{animation-delay:.35s,.35s}.halo .a3{animation-delay:.55s,.7s}.halo .a4{animation-delay:.75s,1.05s}
 @keyframes auraRipple{0%,100%{opacity:.3;transform:scale(.985)}50%{opacity:1;transform:scale(1.035)}}
 @media (prefers-reduced-motion:reduce){.mirror::before{animation:none}}
+
+/* 08.12: bigger portrait, caption under it */
+.mirror{width:min(100%,520px);margin-bottom:64px}
+.mirror figcaption{left:0 !important;right:0 !important;top:calc(100% + 12px);bottom:auto !important;text-align:center;background:none;border:0;box-shadow:none;backdrop-filter:none;padding:0;font-size:1.4rem}
+.mirror figcaption small{font-size:.85rem;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-ink);font-weight:600;margin-top:6px}
+@media (max-width:899px){.hero .mirror{width:min(86vw,420px);margin-bottom:60px}.mirror figcaption{font-size:1.3rem}}
+.door--med .ph img{object-position:50% 16%}
+/* christmas offer */
+.xmas{margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(20px,4vw,56px);align-items:center;
+  background:linear-gradient(160deg,#FBF7F1,#F1E6D6);border-radius:28px;box-shadow:0 0 0 1px var(--gold);padding:clamp(16px,3vw,36px)}
+.xmas__ph{margin:0;border-radius:20px;overflow:hidden;aspect-ratio:4/5}
+.xmas__ph img{width:100%;height:100%;object-fit:cover;display:block}
+.xmas h2{font-family:var(--f-display);font-weight:400;font-size:clamp(2rem,4vw,3rem);line-height:1.05;margin:.3em 0 .35em}
+.xmas__body>p{margin:0 0 1rem;color:var(--ink-soft)}
+.xmas__list{list-style:none;margin:0;padding:0;border-top:1px solid var(--gold)}
+.xmas__list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.xmas__list span{flex:1 1 180px;font-size:1.05rem}
+.xmas__list b{font-family:var(--f-display);font-weight:400;font-size:1.35rem;color:var(--gold-ink)}
+.xmas__list b.xmas__v{font-family:var(--f-body);font-size:.95rem;font-weight:600}
+.xmas__list s{color:var(--ink-soft);font-size:.95rem}
+.xmas__note{margin:1rem 0 0 !important;font-size:.95rem}
+.xmas__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.2rem}
+@media (max-width:760px){.xmas{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -841,7 +864,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
       <figure class="mirror">
         <svg class="halo" viewBox="0 0 100 112" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C9A86C" stop-opacity="0"/><stop offset=".22" stop-color="#C9A86C"/><stop offset=".5" stop-color="#B08D57"/><stop offset=".78" stop-color="#C9A86C"/><stop offset="1" stop-color="#C9A86C" stop-opacity="0"/></linearGradient></defs><path class="a1" d="M7 44A43 43 0 0 1 93 44" pathLength="1"/><path class="a2" d="M1 44A49 49 0 0 1 99 44" pathLength="1"/><path class="a3" d="M-6 44A56 56 0 0 1 106 44" pathLength="1"/><path class="a4" d="M-14 44A64 64 0 0 1 114 44" pathLength="1"/></svg>
         <span class="mirror__img"><img src="img/kinga_portret.webp" alt="Kinga Zalewska, AURA HOLISTIC MEDICAL&amp;SPA" width="804" height="1005" fetchpriority="high"></span>
-        <figcaption>Kinga Zalewska<small>medycyna estetyczna i&nbsp;autologiczna</small></figcaption>
+        <figcaption>Kinga Zalewska<small>zabiegi autologiczne</small></figcaption>
       </figure>
     </div>
   </div>
@@ -849,7 +872,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
   <div class="wrap" style="margin-top:clamp(28px,4vw,48px)">
     <div class="doors">
       <article class="door door--med">
-        <figure class="ph" data-rm><img src="img/start_medical.jpg" alt="Gabinet medycyny estetycznej AURA"></figure>
+        <figure class="ph" data-rm><img src="img/start_autologia.webp" alt="Zabiegi autologiczne w AURA, Kinga Zalewska" width="1080" height="1350" loading="lazy"></figure>
         <span class="door__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
         <div class="door__body">
           <span class="door__tag">Aura MEDICAL</span>
@@ -875,6 +898,27 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
     </div>
   </div>
 
+
+  <div class="wrap">
+    <section class="xmas" aria-labelledby="xmas-h">
+      <figure class="xmas__ph"><img src="img/swieta_2026.webp" alt="Oferta świąteczna AURA HOLISTIC MEDICAL&amp;SPA" width="1080" height="1350" loading="lazy"></figure>
+      <div class="xmas__body">
+        <span class="tag">Oferta świąteczna</span>
+        <h2 id="xmas-h">Święta w AURA</h2>
+        <p>Podaruj prezent swoim bliskim. Mamy vouchery podarunkowe, a wybrane zabiegi są teraz w promocyjnych cenach.</p>
+        <ul class="xmas__list">
+          <li><span>Radiofrekwencja + fibryna</span><b>1000 zł</b><s>1600 zł</s></li>
+          <li><span>Osocze + fibryna</span><b>1000 zł</b><s>1500 zł</s></li>
+          <li><span>Vouchery podarunkowe</span></li>
+        </ul>
+        <p class="xmas__note">I wiele innych zabiegów w świątecznych cenach. Zapytaj o szczegóły.</p>
+        <div class="xmas__cta">
+          <a class="btn btn--solid" href="tel:+48535549554"><svg aria-hidden="true"><use href="#i-tel"/></svg>535 549 554</a>
+          <a class="btn btn--line" href="https://booksy.com/pl-pl/243811_aura-holistic-medical-spa-kinga-zalewska-medycyna-regeneracyjna_medycyna-estetyczna_4404_pruszkow" target="_blank" rel="noopener">Zarezerwuj</a>
+        </div>
+      </div>
+    </section>
+  </div>
   <div class="wrap">
     <ul class="facts" aria-label="Dobrze wiedzieć">
       <li><b>Wizyty tylko po rezerwacji</b><span>terminy w Booksy</span></li>
@@ -1086,7 +1130,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
                 <li><b>Konsultacja</b><span>rozmowa i plan zabiegowy, gratis</span></li>
                 <li><b>Pobranie krwi</b><span>niewielka ilość, na miejscu</span></li>
                 <li><b>Przygotowanie preparatu</b><span>z Twojej krwi, w gabinecie</span></li>
-                <li><b>Zabieg</b><span>wykonuje Kinga Zalewska</span></li>
+                <li><b>Zabieg</b><span>wykonuje Kinga Zalewska, zabiegowiec z&nbsp;wykształceniem medycznym</span></li>
               </ol>
               <div class="cta">
                 <a class="btn btn--solid" href="https://booksy.com/pl-pl/243811_aura-holistic-medical-spa-kinga-zalewska-medycyna-regeneracyjna_medycyna-estetyczna_4404_pruszkow" target="_blank" rel="noopener">Umów konsultację</a>
