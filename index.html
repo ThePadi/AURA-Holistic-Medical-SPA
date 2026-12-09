@@ -809,6 +809,16 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
 .xmas__note{margin:1rem 0 0 !important;font-size:.95rem}
 .xmas__cta{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.2rem}
 @media (max-width:760px){.xmas{grid-template-columns:minmax(0,1fr)}}
+
+/* 09.12: photographer interior photos */
+.salon{margin-top:clamp(36px,5vw,60px)}
+.gal--salon{grid-template-columns:repeat(4,minmax(0,1fr))}
+.gal--salon .tile{aspect-ratio:4/5}
+.gal--salon .tile--ig{display:none}
+.contact__ph{margin:0 0 20px;border-radius:20px;overflow:hidden;aspect-ratio:3/2}
+.contact__ph img{width:100%;height:100%;object-fit:cover;display:block}
+@media (max-width:760px){.gal--salon{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.door--spa .ph img{object-position:50% 72%}
 </style>
 </head>
 <body>
@@ -884,7 +894,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
         </div>
       </article>
       <article class="door door--spa">
-        <figure class="ph" data-rm><img src="img/start_spa.jpg" alt="Strefa Head Spa w AURA"></figure>
+        <figure class="ph" data-rm><img src="img/salon_headspa.webp" alt="Gabinet Head Spa w AURA" width="1066" height="1600" loading="lazy"></figure>
         <span class="door__go" aria-hidden="true"><svg><use href="#i-arrow"/></svg></span>
         <div class="door__body">
           <span class="door__tag">Aura SPA</span>
@@ -1403,7 +1413,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
           <div class="person__body">
             <h3>Kinga Zalewska</h3>
             <p class="role">Medycyna estetyczna i autologiczna</p>
-            <p>Zabiegowiec medycyny estetycznej i autologicznej. Wykonuje u nas także akupunkturę i Head Spa.</p>
+            <p>Zabiegowiec medycyny estetycznej i autologicznej z&nbsp;wykształceniem medycznym. Wykonuje u nas także akupunkturę i Head Spa.</p>
             <a class="textlink" href="#medical">Zabiegi MEDICAL<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
@@ -1416,6 +1426,10 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
             <a class="textlink" href="#spa/paznokcie">Paznokcie<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
+      </div>
+      <div class="salon">
+        <div class="headrow"><h2>Nasz salon</h2></div>
+        <div class="gal gal--salon" data-gal="salon"></div>
       </div>
     </div>
   </section>
@@ -1446,6 +1460,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
         </div>
       </div>
       <div>
+        <figure class="ph contact__ph"><img src="img/salon_szyld.webp" alt="Logo AURA HOLISTIC MEDICAL&amp;SPA na ścianie salonu" width="1600" height="1066" loading="lazy"></figure>
         <h3 style="margin-bottom:6px">Wizyty po rezerwacji</h3>
         <p>Przyjmujemy wyłącznie po wcześniejszej rezerwacji przez Booksy. Wybierz dogodny termin, a na pewno będziemy na Ciebie czekać.</p>
         <div class="links">
@@ -1533,6 +1548,7 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
     skora: { cap: 'Skóra i twarz', items: ['img/r_skora_01.jpg','img/r_skora_02.jpg','img/r_skora_03.jpg','img/r_skora_04.jpg','img/r_skora_05.jpg','img/r_skora_06.jpg','img/r_skora_07.jpg','img/r_skora_08.jpg','img/r_skora_10.jpg'] },
     pmu: { cap: 'Makijaż permanentny', items: ['img/r_pmu_01.jpg','img/r_pmu_02.jpg'] },
     spa: { cap: 'SPA', items: ['img/r_spa_01.jpg','img/r_spa_02.jpg','img/r_spa_03.jpg','img/r_spa_04.jpg','img/r_spa_05.jpg','img/r_spa_06.jpg'] },
+    salon: { cap: 'Wnętrze salonu', items: ['img/salon_recepcja.webp','img/salon_gabinet.webp','img/salon_kacik.webp','img/salon_korytarz.webp'] },
     paznokcie: { cap: 'Paznokcie', items: ['img/paznokcie_01.jpg','img/paznokcie_02.jpg','img/paznokcie_03.jpg','img/paznokcie_04.jpg','img/paznokcie_05.jpg','img/paznokcie_06.jpg','img/paznokcie_07.jpg','img/paznokcie_08.jpg','img/paznokcie_09.jpg','img/paznokcie_10.jpg','img/paznokcie_11.jpg','img/paznokcie_12.jpg','img/paznokcie_13.jpg','img/paznokcie_14.jpg','img/paznokcie_15.jpg','img/paznokcie_16.jpg'] }
   };
 
