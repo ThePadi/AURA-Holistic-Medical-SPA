@@ -819,6 +819,14 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
 .contact__ph img{width:100%;height:100%;object-fit:cover;display:block}
 @media (max-width:760px){.gal--salon{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .door--spa .ph img{object-position:50% 72%}
+
+/* christmas countdown */
+.cd{margin:0 0 1.1rem}
+.cd__lbl{display:block;font-size:.85rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-ink);font-weight:600;margin-bottom:8px}
+.cd__row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:360px}
+.cd__row span{display:flex;flex-direction:column;align-items:center;padding:10px 4px 8px;border-radius:14px;background:var(--paper);box-shadow:inset 0 0 0 1px var(--gold)}
+.cd__row b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.6rem,3vw,2rem);line-height:1;color:var(--espresso);font-variant-numeric:tabular-nums}
+.cd__row i{font-style:normal;font-size:.8125rem;color:var(--ink-soft);margin-top:4px}
 </style>
 </head>
 <body>
@@ -910,12 +918,18 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
 
 
   <div class="wrap">
-    <section class="xmas" aria-labelledby="xmas-h">
+    <section class="xmas" id="xmas" aria-labelledby="xmas-h">
       <figure class="xmas__ph"><img src="img/swieta_2026.webp" alt="Oferta świąteczna AURA HOLISTIC MEDICAL&amp;SPA" width="1080" height="1350" loading="lazy"></figure>
       <div class="xmas__body">
         <span class="tag">Oferta świąteczna</span>
         <h2 id="xmas-h">Święta w AURA</h2>
-        <p>Podaruj prezent swoim bliskim. Mamy vouchery podarunkowe, a wybrane zabiegi są teraz w promocyjnych cenach.</p>
+        <p>Podaruj prezent swoim bliskim. Mamy vouchery podarunkowe, a wybrane zabiegi są teraz w promocyjnych cenach. Promocja trwa do 31 grudnia.</p>
+        <div class="cd" aria-label="Do końca promocji">
+          <span class="cd__lbl">Do końca promocji zostało</span>
+          <div class="cd__row" role="timer" aria-live="off">
+            <span><b data-cd="d">00</b><i>dni</i></span><span><b data-cd="h">00</b><i>godz.</i></span><span><b data-cd="m">00</b><i>min</i></span><span><b data-cd="s">00</b><i>sek.</i></span>
+          </div>
+        </div>
         <ul class="xmas__list">
           <li><span>Radiofrekwencja + fibryna</span><b>1000 zł</b><s>1600 zł</s></li>
           <li><span>Osocze + fibryna</span><b>1000 zł</b><s>1500 zł</s></li>
@@ -1828,6 +1842,17 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
     var dx = e.changedTouches[0].clientX - tx; tx = null;
     if (Math.abs(dx) > 50) show(idx + (dx < 0 ? 1 : -1));
   });
+})();
+</script>
+
+<script>
+(function(){
+  var END=Date.parse('2026-12-31T23:59:59+01:00'),box=document.getElementById('xmas');if(!box)return;
+  var wrap=box.parentNode,el={};['d','h','m','s'].forEach(function(k){el[k]=box.querySelector('[data-cd="'+k+'"]')});
+  function pad(n){return (n<10?'0':'')+n}
+  function tick(){var t=END-Date.now();if(t<=0){wrap.remove();return false}
+    t=Math.floor(t/1000);el.d.textContent=pad(Math.floor(t/86400));el.h.textContent=pad(Math.floor(t%86400/3600));el.m.textContent=pad(Math.floor(t%3600/60));el.s.textContent=pad(t%60);return true}
+  if(tick())var iv=setInterval(function(){if(!tick())clearInterval(iv)},1000);
 })();
 </script>
 </body>
