@@ -828,6 +828,10 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
 .cd__row b{font-family:var(--f-display);font-weight:400;font-size:clamp(1.6rem,3vw,2rem);line-height:1;color:var(--espresso);font-variant-numeric:tabular-nums}
 .cd__row i{font-style:normal;font-size:.8125rem;color:var(--ink-soft);margin-top:4px}
 @media (max-width:899px){.hero .mirror{width:min(100vw,450px);margin-top:clamp(24px,8vw,48px)}}
+@media (max-width:899px){.hero .mirror{width:min(100vw,450px,calc((100svh - 340px) / 1.12));min-width:260px;margin-top:10px}}
+.door .ph{aspect-ratio:4/3}
+.door--med .ph img{object-position:50% 34%}
+@media (max-width:760px){.door .ph{aspect-ratio:1/1}.door--med .ph img{object-position:50% 30%}}
 </style>
 </head>
 <body>
@@ -1424,11 +1428,11 @@ h2{font-size:clamp(2rem,4.6vw,3.2rem)}
       </div>
       <div class="team">
         <article class="person">
-          <figure class="ph person__ph"><span class="mono" aria-hidden="true">KZ</span><img src="img/zespol_kinga.jpg" alt="Kinga Zalewska"></figure>
+          <figure class="ph person__ph"><span class="mono" aria-hidden="true">KZ</span><img src="img/zespol_kinga_zakiet.webp" alt="Kinga Zalewska" width="789" height="1064" loading="lazy"></figure>
           <div class="person__body">
             <h3>Kinga Zalewska</h3>
             <p class="role">Medycyna estetyczna i autologiczna</p>
-            <p>Zabiegowiec medycyny estetycznej i autologicznej z&nbsp;wykształceniem medycznym. Wykonuje u nas także akupunkturę i Head Spa.</p>
+            <p>Zabiegowiec medycyny estetycznej i autologicznej z&nbsp;wykształceniem medycznym. Wykonuje u nas także akupunkturę.</p>
             <a class="textlink" href="#medical">Zabiegi MEDICAL<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
           </div>
         </article>
