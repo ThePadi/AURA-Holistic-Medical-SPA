@@ -50,6 +50,10 @@ p{margin:0 0 1em}
 .rate{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;margin-top:22px;color:var(--soft)}
 .stars{display:inline-flex;gap:3px}.stars svg{width:18px;height:18px;fill:var(--gold)}
 .rate b{font-family:var(--fd);font-weight:400;font-size:1.3rem;color:var(--ink)}
+.dl{display:inline-flex;align-items:center;gap:10px;min-height:48px;margin-top:26px;padding:0 26px;border-radius:999px;background:linear-gradient(180deg,#977442,#7A5A2E);color:#FFF8EE;text-decoration:none;font-weight:600;font-size:.95rem;letter-spacing:.02em;box-shadow:0 12px 26px -16px rgba(58,46,36,.7);transition:filter .3s}
+.dl:hover{filter:brightness(1.08)}
+.dl svg{width:18px;height:18px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.end .dl{margin-top:24px;padding:0 26px;background:none;box-shadow:inset 0 0 0 1px #C9A86C;color:#E2C58F}
 .mirror{position:relative;margin:0 0 28px;justify-self:center;width:min(100%,470px);aspect-ratio:1/1.12}
 .mirror::before{content:"";position:absolute;z-index:0;left:-14%;right:-14%;top:-12%;bottom:4%;border-radius:50%;pointer-events:none;
  background:radial-gradient(closest-side at 50% 42%,rgba(205,160,88,.9),rgba(201,160,92,.62) 50%,rgba(201,168,108,.24) 75%,rgba(201,168,108,0));filter:blur(22px);animation:glow 4.2s ease-in-out infinite;transform-origin:50% 45%}
@@ -313,6 +317,7 @@ p{margin:0 0 1em}
  #wyniki .shead{margin-bottom:48px}
  .weeks{margin-top:28px}.note{margin-top:28px}
  .toc{display:grid !important}
+ .dl{display:none !important}
  .dark{margin-top:0}
  .grp,.pg,.tl>li,.month,.week,.box,.home,.dbox,.steady,.gloss div,.note,.weeks,.devwrap,.devc,.mob li,.serp,.revcard,.gbp>div{break-inside:avoid}
  .shead{break-after:avoid}
@@ -372,6 +377,7 @@ p{margin:0 0 1em}
    <p class="cover__meta">auraholistic.pl · Pruszków, ul. Wołowskiego 2<br>stan na 20 grudnia 2026 · dane Google do 17 grudnia</p>
    <p class="cover__lead">W tym raporcie jest wszystko, co zrobiliśmy, żeby klientki z Pruszkowa i okolic łatwiej znajdowały AURA w Google: prawdziwe liczby z Google Search Console i z Twojej wizytówki, to, co już działa, gdzie jest jeszcze miejsce na wzrost i plan na kolejne miesiące.</p>
    <div class="rate"><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.4l-6 3.4 1.5-6.7-5.1-4.6 6.8-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.4l-6 3.4 1.5-6.7-5.1-4.6 6.8-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.4l-6 3.4 1.5-6.7-5.1-4.6 6.8-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.4l-6 3.4 1.5-6.7-5.1-4.6 6.8-.7z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.6l2.8 6.2 6.8.7-5.1 4.6 1.5 6.7L12 17.4l-6 3.4 1.5-6.7-5.1-4.6 6.8-.7z"/></svg></span><span><b>4,9</b> z 46 opinii w Google</span><span><b>5,0</b> z 204 opinii na Booksy</span></div>
+   <a class="dl" href="Raport-SEO-AURA-grudzien-2026.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11M7.5 10.5l4.5 4.5 4.5-4.5M5 19.5h14"/></svg>Pobierz raport PDF</a>
   </div>
   <figure class="mirror">
    <svg class="halo" viewBox="0 0 100 112" aria-hidden="true"><defs><linearGradient id="hg" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#C9A86C" stop-opacity="0"/><stop offset=".22" stop-color="#C9A86C"/><stop offset=".5" stop-color="#B08D57"/><stop offset=".78" stop-color="#C9A86C"/><stop offset="1" stop-color="#C9A86C" stop-opacity="0"/></linearGradient></defs><path class="a1" d="M7 44A43 43 0 0 1 93 44"/><path class="a2" d="M1 44A49 49 0 0 1 99 44"/><path class="a3" d="M-6 44A56 56 0 0 1 106 44"/><path class="a4" d="M-14 44A64 64 0 0 1 114 44"/></svg>
@@ -552,6 +558,7 @@ p{margin:0 0 1em}
  <div class="wrap">
   <a class="logo" href="https://auraholistic.pl/"><b>AURA</b><small>Holistic Medical &amp; SPA</small></a>
   <p class="next">Kolejny raport przygotujemy w styczniu.</p>
+  <a class="dl" href="Raport-SEO-AURA-grudzien-2026.pdf" download><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5v11M7.5 10.5l4.5 4.5 4.5-4.5M5 19.5h14"/></svg>Pobierz raport PDF</a>
   <p>Źródła: Google Search Console dla auraholistic.pl (2–17 grudnia 2026), statystyki wizytówki Google AURA HOLISTIC MEDICAL&amp;SPA (lipiec–grudzień 2026), Booksy. Google podaje dane z ostatnich dni z kilkudniowym opóźnieniem.<br>ul. Wołowskiego 2, lokal U3, 05-803 Pruszków · <a href="https://auraholistic.pl/">auraholistic.pl</a></p>
  </div>
 </footer>
